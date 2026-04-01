@@ -7,4 +7,4 @@ git status
 git add .
 git commit -m "Commit Message"
 git log
-git log --oneline
+git log --oneline 
